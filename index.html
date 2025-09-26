@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Lucas Mota - Desenvolvedor Full Stack | React.js | Next.js | .NET Core | C# | JavaScript | TypeScript</title>
+    <meta name="description" content="Desenvolvedor Full Stack com 2 anos de experiência em React.js, Next.js, .NET Core, C#, JavaScript, TypeScript, PostgreSQL, Python. Especialista em arquiteturas modernas e soluções escaláveis.">
+    <meta name="keywords" content="desenvolvedor full stack, react, nextjs, dotnet core, csharp, javascript, typescript, postgresql, python, frontend, backend, desenvolvedor web, programador">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #000;
+            background-color: #fff;
+            font-size: 16px;
+        }
+
+        .container {
+            width: 100%;
+            margin: 0;
+            padding: 20px;
+            background-color: #fff;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            font-weight: 700;
+            color: #000;
+            margin-bottom: 5px;
+        }
+
+        .header h2 {
+            font-size: 1.2em;
+            color: #333;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .contact-info span {
+            color: #000;
+            font-size: 1.05em;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section h3 {
+            font-size: 1.4em;
+            color: #000;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            font-weight: 600;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+        }
+
+        .profile-text {
+            text-align: justify;
+            color: #000;
+            line-height: 1.7;
+        }
+
+        .experience-item, .education-item {
+            margin-bottom: 20px;
+        }
+
+        .job-title {
+            font-weight: 600;
+            color: #000;
+            font-size: 1.1em;
+        }
+
+        .company {
+            font-weight: 600;
+            color: #000;
+            margin-bottom: 5px;
+        }
+
+        .duration {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+
+        .responsibilities {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .responsibilities li {
+            margin-bottom: 5px;
+            position: relative;
+            padding-left: 15px;
+            color: #000;
+        }
+
+        .responsibilities li:before {
+            content: "•";
+            color: #000;
+            position: absolute;
+            left: 0;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category h4 {
+            font-weight: 600;
+            color: #000;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            font-size: 1.05em;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .skill-tag {
+            background-color: #f0f0f0;
+            color: #000;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.95em;
+            border: 1px solid #ccc;
+        }
+
+        .courses-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .courses-list li {
+            margin-bottom: 8px;
+            padding-left: 15px;
+            position: relative;
+            color: #000;
+        }
+
+        .courses-list li:before {
+            content: "✓";
+            color: #000;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        @media print {
+            body {
+                font-size: 13px;
+                margin: 0;
+                padding: 0;
+                width: 100%;
+                height: 100%;
+                background: white !important;
+            }
+            .container {
+                padding: 15px;
+                margin: 0;
+                max-width: 100% !important;
+                width: 100% !important;
+                box-sizing: border-box;
+            }
+            .header h1 {
+                font-size: 1.8em;
+                margin-bottom: 8px;
+            }
+            .header h2 {
+                font-size: 1em;
+                margin-bottom: 15px;
+            }
+            .contact-info {
+                gap: 15px;
+                margin-bottom: 20px;
+            }
+            .section {
+                margin-bottom: 25px;
+                page-break-inside: avoid;
+            }
+            .section h3 {
+                font-size: 1.2em;
+                margin-bottom: 12px;
+            }
+            .experience-item {
+                margin-bottom: 15px;
+                page-break-inside: avoid;
+            }
+            .responsibilities li {
+                margin-bottom: 3px;
+                line-height: 1.4;
+            }
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+            .skill-tag {
+                font-size: 0.9em;
+                padding: 3px 8px;
+            }
+            .profile-text {
+                line-height: 1.5;
+            }
+            
+            /* Força quebra de página quando necessário */
+            .page-break {
+                page-break-before: always;
+            }
+            
+            /* Evita quebra de página em elementos importantes */
+            .experience-item,
+            .education-item {
+                page-break-inside: avoid;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header" role="banner">
+            <h1>João Lucas Mota</h1>
+            <h2>Desenvolvedor Full Stack</h2>
+            <div class="contact-info">
+                <span>📧 <a href="mailto:joaolucasmmd@gmail.com" style="color: #000; text-decoration: none;">joaolucasmmd@gmail.com</a></span>
+                <span>📱 (11) 99348-2318</span>
+                <span>💻 <a href="https://github.com/joaolucasMota" target="_blank" style="color: #000; text-decoration: none;">github.com/joaolucasMota</a></span>
+                <span>🔗 <a href="https://www.linkedin.com/in/joaolucasmota/" target="_blank" style="color: #000; text-decoration: none;">linkedin.com/in/joaolucasmota</a></span>
+            </div>
+        </header>
+
+
+        <section class="section">
+            <h3>Perfil Profissional</h3>
+            <p class="profile-text">
+                Desenvolvedor Full Stack com 2 anos de experiência sólida em desenvolvimento web, 
+                especializado em construir aplicações robustas utilizando .NET Core com C#, PostgreSQL, 
+                Keycloak, Next.js 15 e Shadcn UI. Possuo expertise tanto em desenvolvimento frontend 
+                quanto backend, com foco em arquiteturas modernas como Micro Frontend e Module Federation. 
+                Tenho experiência comprovada em projetos diversificados incluindo e-commerce, aplicações 
+                com IA, plataformas educacionais e soluções de analytics, atendendo clientes como Natura 
+                e Avon. Busco constantemente aprimorar minhas habilidades técnicas e contribuir para 
+                projetos inovadores que demandem soluções escaláveis e performáticas.
+            </p>
+        </section>
+
+        <section class="section">
+            <h3>Experiência Profissional</h3>
+            
+            <div class="experience-item">
+                <div class="company">Hypesoft</div>
+                <div class="job-title">Desenvolvedor Júnior</div>
+                <div class="duration">05/2024 - Atual</div>
+                <ul class="responsibilities">
+                    <li>Desenvolvimento e manutenção de aplicações web modernas utilizando Next.js 15, TypeScript e Shadcn UI, garantindo alta performance e experiência do usuário otimizada</li>
+                    <li>Criação de aplicações Full Stack com backend .NET Core/C# e frontend Next.js, implementando arquiteturas robustas e escaláveis</li>
+                    <li>Implementação de sistemas de autenticação e autorização utilizando Keycloak, garantindo segurança e controle de acesso granular</li>
+                    <li>Desenvolvimento de arquitetura Micro Frontend escalável com React.js e Module Federation (Webpack 5), facilitando a manutenção e deploy independente de módulos distribuídos</li>
+                    <li>Criação de APIs RESTful com Python e .NET, integrando com frontends modernos e garantindo comunicação eficiente entre serviços</li>
+                    <li>Construção de plataforma e-commerce responsiva com React.js, implementando Design System corporativo e funcionalidades de carrinho, checkout e gestão de produtos</li>
+                    <li>Colaboração em equipe multidisciplinar utilizando metodologias ágeis, participando de code reviews e garantindo qualidade do código</li>
+                    <li>Otimização de performance de aplicações web, implementando lazy loading, code splitting e boas práticas de SEO</li>
+                </ul>
+            </div>
+
+
+        </section>
+
+        <section class="section">
+            <h3>Projetos Relevantes</h3>
+            
+            <div class="experience-item">
+                <div class="company">Plataforma de Cursos - Flint</div>
+                <div class="job-title">Desenvolvedor Full Stack</div>
+                <div class="duration">Projeto Corporativo</div>
+                <ul class="responsibilities">
+                    <li>Desenvolvimento de plataforma completa de cursos online para atendimento aos clientes Natura e Avon</li>
+                    <li>Implementação de sistema de gestão de conteúdo, acompanhamento de progresso e certificações</li>
+                    <li>Integração com APIs corporativas e desenvolvimento de dashboard administrativo</li>
+                    <li>Plataforma utilizada em campanha oficial para treinamento de colaboradores das empresas</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="company">Broker Metrics - Vista Livre</div>
+                <div class="job-title">Desenvolvedor Full Stack</div>
+                <div class="duration">Plataforma de Analytics</div>
+                <ul class="responsibilities">
+                    <li>Desenvolvimento de plataforma especializada em análise de métricas para corretores imobiliários</li>
+                    <li>Implementação de dashboards interativos com visualização de dados em tempo real</li>
+                    <li>Criação de sistema de relatórios personalizados e indicadores de performance</li>
+                    <li>Integração com WhatsApp Business API e Hubspot</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section" role="region" aria-labelledby="skills-heading">
+            <h3 id="skills-heading">Competências Técnicas</h3>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Frontend</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">HTML5/CSS3</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Styling & UI</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Bootstrap</span>
+                        <span class="skill-tag">Less</span>
+                        <span class="skill-tag">Shadcn UI</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Backend & Database</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">.NET Core</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Ferramentas</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Webpack</span>
+                        <span class="skill-tag">Module Federation</span>
+                        <span class="skill-tag">Jest</span>
+                        <span class="skill-tag">Keycloak</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h3>Formação Acadêmica</h3>
+            
+            <div class="education-item">
+                <div class="company">SENAC-SP</div>
+                <div class="job-title">Análise e Desenvolvimento de Sistemas</div>
+                <div class="duration">12/2024</div>
+            </div>
+
+            <div class="education-item">
+                <div class="company">Centro Universitário Sumaré</div>
+                <div class="job-title">Bacharelado em Administração</div>
+                <div class="duration">12/2021</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h3>Cursos e Certificações</h3>
+            <ul class="courses-list">
+                <li>Bootcamp Frontend Ada Tech em parceria com iFood (6 meses)</li>
+                <li>React.js do Zero ao Avançado na Prática</li>
+                <li>Bootstrap 5 do Básico ao Avançado</li>
+                <li>JavaScript Completo - Curso em Vídeo</li>
+                <li>MySQL - Curso em Vídeo</li>
+                <li>Python 3 - Curso em Vídeo</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
